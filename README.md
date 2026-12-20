@@ -1,3 +1,4 @@
+![Abdos Costauds – Exercices fitness et musculation](banniere-1280x640.png)
 # Abdos Costauds – Exercices fitness et musculation
 
 Code source : https://github.com/gamespod235/abdos-costauds
