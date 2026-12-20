@@ -36,4 +36,4 @@ Réglages › Mes données › Effacer mes données, ou désinstaller l'applicat
 L'application ne collecte aucune donnée, y compris pour les moins de 13 ans.
 
 ## Contact
-Pour toute question, ouvre un ticket dans l'onglet « Issues » du dépôt GitHub de l'application.
+Pour toute question, ouvre un ticket sur https://github.com/gamespod235/abdos-costauds/issues

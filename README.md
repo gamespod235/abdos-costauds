@@ -1,5 +1,7 @@
 # Abdos Costauds – Exercices fitness et musculation
 
+Code source : https://github.com/gamespod235/abdos-costauds
+
 Application Android d'entraînement au poids du corps, **sans publicité, sans compte et sans connexion Internet**.
 Toutes les données restent sur le téléphone.
 

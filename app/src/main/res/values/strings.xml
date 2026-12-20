@@ -3,7 +3,6 @@
     <string name="app_name">Abdos Costauds - Exercices fitness et musculation</string>
     <!-- Short name under the icon on the home screen. -->
     <string name="launcher_name">Abdos Costauds</string>
-    <!-- Address of the public source code (required by the AGPL). Fill in before publishing, e.g.
-         https://github.com/ton-compte/abdos-costauds. Left empty, the credits screen shows no link. -->
-    <string name="source_code_url" translatable="false"></string>
+    <!-- Address of the public source code, shown in the credits (required by the AGPL). -->
+    <string name="source_code_url" translatable="false">https://github.com/gamespod235/abdos-costauds</string>
 </resources>

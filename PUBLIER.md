@@ -13,24 +13,20 @@ La clé de signature reste dans `Documents\Abdos Costauds - signature`, **jamais
 Garde-en une copie hors de l'ordinateur : sans elle, plus aucune mise à jour ne s'installera par-dessus.
 
 ## 2. Code source sur GitHub
-1. Crée un dépôt public `abdos-costauds` sur GitHub (sans README, ni licence, ni .gitignore : ils sont déjà là).
-2. Dans `app/src/main/res/values/strings.xml`, renseigne `source_code_url` avec l'adresse du dépôt
-   (l'AGPL demande d'indiquer où trouver le code source), puis recompile.
-3. Dans ce dossier :
+Dépôt : https://github.com/gamespod235/abdos-costauds (adresse déjà indiquée dans l'app, page Crédits et licences, comme le demande l'AGPL).
+
+1. Crée sur GitHub le dépôt public `abdos-costauds` du compte `gamespod235`,
+   sans README, ni licence, ni .gitignore : ils sont déjà là.
+2. Le dépôt local est prêt (branche `main`, distant `origin` configuré). Dans ce dossier :
    ```
-   git init
-   git add .
-   git commit -m "Abdos Costauds 3.4.1"
-   git branch -M main
-   git remote add origin https://github.com/<ton-compte>/abdos-costauds.git
    git push -u origin main
    ```
-4. Vérifie sur GitHub qu'aucun fichier `.jks`, `signature.properties` ou `local.properties` n'apparaît.
-5. Active *Settings › Code security › Private vulnerability reporting* (utilisé par `SECURITY.md`).
+3. Vérifie sur GitHub qu'aucun fichier `.jks`, `signature.properties` ou `local.properties` n'apparaît.
+4. Active *Settings › Code security › Private vulnerability reporting* (utilisé par `SECURITY.md`).
 
 ## 3. Publier l'APK (GitHub Releases)
 1. *Releases › Draft a new release*, tag `v3.4.1`.
-2. Joins l'APK, nommé par exemple `abdos-costauds-3.4.1.apk`.
+2. Joins l'APK et l'AAB de `publication/release/`, nommé par exemple `abdos-costauds-3.4.1.apk`.
 3. Colle dans la description le texte de `publication/notes-de-version.txt` et l'empreinte SHA-256
    de `publication/SHA256SUMS.txt`, pour que chacun puisse vérifier le fichier.
 

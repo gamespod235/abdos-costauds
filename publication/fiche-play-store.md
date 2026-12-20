@@ -37,8 +37,9 @@ Santé et remise en forme
 Fitness, Musculation, Entraînement à domicile
 
 ## Contact
-Lien vers le dépôt GitHub (onglet Issues). Le Play Store exige aussi une adresse e-mail de contact, qui n'est pas affichée dans l'app.
+https://github.com/gamespod235/abdos-costauds/issues
+
+Le Play Store exige aussi une adresse e-mail de contact, qui n'est pas affichée dans l'app.
 
 ## Politique de confidentialité (URL)
-Adresse publique du fichier `PRIVACY.md` sur GitHub, par exemple
-`https://github.com/<ton-compte>/abdos-costauds/blob/main/PRIVACY.md`.
+https://github.com/gamespod235/abdos-costauds/blob/main/PRIVACY.md
