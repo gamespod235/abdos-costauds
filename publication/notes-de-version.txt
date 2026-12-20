@@ -1,0 +1,7 @@
+Abdos Costauds 3.4.1
+
+- Visuels des exercices vérifiés : uniquement des images sous licence libre (wger.de, CC-BY-SA), des dessins originaux et les visuels de l'éditeur.
+- 47 exercices redessinés, crédits complets dans Réglages > À propos > Crédits et licences.
+- Code source publié sous licence GNU AGPL 3.0.
+- Indications pendant la séance (la séance se met en pause), rappel d'entraînement, diagramme des séances, sauvegarde et restauration des données.
+- Aucune publicité, aucun compte, aucune connexion Internet.

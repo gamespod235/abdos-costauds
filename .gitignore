@@ -1,0 +1,20 @@
+# Build
+.gradle/
+.kotlin/
+build/
+captures/
+*.apk
+*.aab
+*.apks
+
+# Local configuration: SDK path and signing key, never committed
+local.properties
+signature.properties
+*.jks
+*.keystore
+*.p12
+
+# IDE
+.idea/
+*.iml
+.DS_Store

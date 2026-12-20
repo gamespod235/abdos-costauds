@@ -1,0 +1,4 @@
+<resources>
+    <!-- Background blue of logop.jpg. -->
+    <color name="logo_blue">#FF2453D1</color>
+</resources>

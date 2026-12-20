@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo of the app without its background, cropped to the drawing. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp" android:height="98dp"
+    android:viewportWidth="748" android:viewportHeight="764">
+    <group android:translateX="-138" android:translateY="-132">
+        <path android:fillColor="#FFFFFF" android:pathData="M194,132 L438,132 C469.5,132 495,157.5 495,189 L495,343 C495,379 470,408 434,411 L210,431 C171,434 138,402 138,362 L138,189 C138,157.5 163,132 194,132 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M240,468 L451,450 C475,448 495,467 495,491 L495,626 C495,648 477,666 455,666 L272,666 C245,666 222,646 218,620 L199.5,520 C195,493 214,470 240,468 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M299,707 L464,707 C481,707 495,721 495,738 L495,873 C495,887 483,898 469,896 L346,886 C313,884 286,858 280,826 L265,749 C261,727 277,707 299,707 Z" />
+        <group android:scaleX="-1" android:pivotX="512">
+            <path android:fillColor="#FFFFFF" android:pathData="M194,132 L438,132 C469.5,132 495,157.5 495,189 L495,343 C495,379 470,408 434,411 L210,431 C171,434 138,402 138,362 L138,189 C138,157.5 163,132 194,132 Z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M240,468 L451,450 C475,448 495,467 495,491 L495,626 C495,648 477,666 455,666 L272,666 C245,666 222,646 218,620 L199.5,520 C195,493 214,470 240,468 Z" />
+            <path android:fillColor="#FFFFFF" android:pathData="M299,707 L464,707 C481,707 495,721 495,738 L495,873 C495,887 483,898 469,896 L346,886 C313,884 286,858 280,826 L265,749 C261,727 277,707 299,707 Z" />
+        </group>
+    </group>
+</vector>
